@@ -137,6 +137,26 @@ EOF
 echo "Wrote global Claude Code permissions to ~/.claude/settings.json"
 
 echo "Done! Run 'claude' to start."
+# ----------------------------------------------------------------------------
+# Extensions VS Code (Open VSX)
+# ----------------------------------------------------------------------------
+  
+EXTENSIONS=(
+    mechatroner.rainbow-csv
+    janisdd.vscode-edit-csv
+    AykutSarac.jsoncrack-vscode
+    redhat.vscode-yaml
+    tamasfe.even-better-toml
+    dvirtz.parquet-viewer
+    pomdtr.excalidraw-editor
+  )
+
+  for ext in "${EXTENSIONS[@]}"; do
+    code-server --install-extension "$ext" || echo "Échec de l'installation : 
+  $ext"
+  done
+
+
 
 # ----------------------------------------------------------------------------
 # Other tools
