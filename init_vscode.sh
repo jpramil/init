@@ -149,6 +149,7 @@ EXTENSIONS=(
     tamasfe.even-better-toml
     dvirtz.parquet-viewer
     pomdtr.excalidraw-editor
+    anthropic.claude-code
   )
 
   for ext in "${EXTENSIONS[@]}"; do
